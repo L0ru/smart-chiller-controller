@@ -3,6 +3,34 @@
 
 An embedded systems project that simulates a water chiller controller using Embedded C and an STM32 microcontroller.
 
+
+## Live Demo
+
+[![Run on Wokwi](https://img.shields.io/badge/Run%20on-Wokwi-blue)](https://wokwi.com/projects/482065154622650369)
+
+Explore the interactive simulation directly in your browser.
+
+### How to use
+
+1. Open the Wokwi simulation.
+2. Start the simulation using the Play button.
+3. Click the NTC sensor to adjust the water temperature.
+4. Use the green button to increase the target temperature.
+5. Use the blue button to decrease the target temperature.
+6. Toggle the slide switch to simulate a sensor fault.
+7. Monitor the system behaviour through the LEDs and Serial Monitor.
+
+### LED Indicators
+
+| LED | Function |
+|---|---|
+| Green (onboard) | Compressor status |
+| Red | Fan speed (PWM) |
+| Yellow | High temperature or sensor fault alarm |
+
+The compressor has a 10-second minimum OFF time for demonstration purposes.
+
+
 ## Project Overview
 
 This project was developed as a personal learning project to explore embedded systems, refrigeration control logic, microcontroller peripherals and firmware development.
